@@ -48,14 +48,9 @@ ATA
 ## Sample Output
 
 ```text
-Linear Matching:
-0
-2
+Linear Matching: 0 2
 
-Circular Matching:
-0
-2
-4
+Circular Matching: 0 2 4
 ```
 
 ## Another Example
@@ -70,11 +65,9 @@ TAC
 **Output:**
 
 ```text
-Linear Matching:
-Not Found
+Linear Matching: Not Found
 
-Circular Matching:
-3
+Circular Matching: 3
 ```
 
 ## Time and Space Complexity
